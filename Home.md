@@ -2,7 +2,7 @@ Welcome to the gatsby-theme-admonation wiki!
 
 ## Links
 * [Theme Installation](https://github.com/baradm100/gatsby-theme-admonation/wiki/Theme-Installation)
-* Features
+* [Features](https://github.com/baradm100/gatsby-theme-admonation/wiki/Features)
 * Starter
 * Local Development
 * How To
